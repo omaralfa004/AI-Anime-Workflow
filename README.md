@@ -64,3 +64,8 @@ cp -R AI-Anime-Workflow/skills/* ~/.claude/skills/
 **Direction:** Omar Alfageeh ([portfolio](https://omaralfageeh.com)). **Images and video:** Seedream and Seedance (Dreamina), Kling. **Prompts, edit, sound mix and documentation:** Claude, under my direction.
 
 **Music and sound effects in the film,** via Freesound and Pixabay: ETHNICsoundscapes, ajneye, cabled_mess, neilsher, Samuel F. Johanns. Those belong to their creators.
+
+## License
+
+- **The workflow is free to use** under the [MIT License](LICENSE): the skills, guides, notes and scripts.
+- **Pichaq is not.** The film, script, images, story, characters and logo are all rights reserved. See [`LICENSE-PICHAQ.md`](LICENSE-PICHAQ.md) for the full list.
