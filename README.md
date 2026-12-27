@@ -67,5 +67,5 @@ cp -R AI-Anime-Workflow/skills/* ~/.claude/skills/
 
 ## License
 
-- **The workflow is free to use** under the [MIT License](LICENSE): the skills, guides, notes and scripts.
+- **The workflow is free to use** under the [MIT License](LICENSE): the skills, guides, prompts, notes and scripts.
 - **Pichaq is not.** The film, script, images, story, characters and logo are all rights reserved. See [`LICENSE-PICHAQ.md`](LICENSE-PICHAQ.md) for the full list.

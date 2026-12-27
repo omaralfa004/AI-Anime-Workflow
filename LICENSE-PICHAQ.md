@@ -5,7 +5,7 @@ The [MIT License](LICENSE) covers the workflow. It does not cover **Pichaq**, th
 ## Free to use under MIT
 
 - The skills in `skills/`
-- The guides and notes: every `.md` file in this repository
+- The guides, notes and prompts: every `.md` and `.txt` file in this repository
 - The scripts in `examples/edit/scripts/` and `examples/thumbnail/compose.py`
 - The credit log, `examples/kling_credits.csv`
 
